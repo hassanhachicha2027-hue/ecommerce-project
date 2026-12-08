@@ -6,7 +6,6 @@ Application e-commerce MERN (MongoDB, Express, React, Node.js) réalisée dans l
 
 - `backend/` : API Express + MongoDB (authentification JWT, rôles, commandes, upload d'images, statistiques, serveur MCP, proxy Gemini)
 - `frontend/` : application React (Vite, React-Bootstrap) : boutique, panier, commandes, administration, agent IA
-- `docs/`, `backend/docs/`, `frontend/docs/` : ateliers (tutoriels HTML)
 
 ## Lancement en local
 

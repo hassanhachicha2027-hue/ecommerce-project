@@ -16,3 +16,9 @@ logs/
 !.vscode/extensions.json
 .idea/
 .DS_Store
+
+# Dossiers non publiés (ateliers et documentation, gardés en local)
+/08-12-2026/
+/docs/
+backend/docs/
+frontend/docs/
