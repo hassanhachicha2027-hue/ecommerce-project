@@ -1,0 +1,18 @@
+# Dépendances
+node_modules/
+
+# Secrets : ne jamais publier les fichiers .env (modèles : .env.example)
+.env
+.env.local
+
+# Fichiers générés
+dist/
+backend/uploads/
+logs/
+*.log
+
+# Éditeurs / système
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
