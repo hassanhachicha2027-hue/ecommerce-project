@@ -22,3 +22,7 @@ logs/
 /docs/
 backend/docs/
 frontend/docs/
+
+# Documents (gardés en local)
+*.pdf
+*.docx
